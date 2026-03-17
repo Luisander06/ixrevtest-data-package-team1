@@ -1,0 +1,5 @@
+[
+  { "test_case": "ISS Orbit", "altitude_km": 400, "expected_velocity": 7.6686 },
+  { "test_case": "Geo Orbit", "altitude_km": 35786, "expected_velocity": 3.0746 },
+  { "test_case": "Error Test", "altitude_km": -100, "expected_velocity": "ERROR" }
+]

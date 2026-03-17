@@ -1,0 +1,4 @@
+# Interface Control Document (ICD)
+- Input: altitude_km (Float, kilometers above Earth surface. Must be >= 0)
+- Output: orbital_velocity (Float, kilometers per second)
+- Constants: MU_EARTH = 398600.4418, R_EARTH = 6371.0
